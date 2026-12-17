@@ -31,6 +31,14 @@ npm run build
 npm run preview
 ```
 
+## Deploying to GitHub Pages
+
+The repo includes `.github/workflows/deploy.yml`, which builds the app and deploys `dist/` on every push to `main`. One-time setup in the repo:
+
+**Settings → Pages → Build and deployment → Source → "GitHub Actions"**
+
+Then the site is live at `https://<user>.github.io/<repo>/` and redeploys automatically on each push. (Do not use "Deploy from a branch" against `main` — that serves the unbuilt Vite sources.)
+
 ## Controls
 
 | Input | Action |

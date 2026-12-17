@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mistral Orbital Command // Live Satellite &amp; Debris Tracker</title>
+    <meta
+      name="description"
+      content="Real-time 3D tracker of satellites and space debris orbiting Earth from live TLE data, styled as a Mistral mission-control console."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <div id="scene"></div>
+    <div id="labels"></div>
+
+    <div id="reticle" hidden>
+      <span class="r-tl"></span><span class="r-tr"></span><span class="r-bl"></span><span class="r-br"></span>
+      <div id="reticle-label"></div>
+    </div>
+
+    <div class="viewport-brackets" aria-hidden="true">
+      <span class="vb-tl"></span><span class="vb-tr"></span><span class="vb-bl"></span><span class="vb-br"></span>
+    </div>
+
+    <header id="topbar">
+      <div class="brand">
+        <div id="logo-top" class="logo"></div>
+        <div class="brand-text">
+          <span class="brand-name">MISTRAL</span>
+          <span class="brand-sub">ORBITAL COMMAND</span>
+        </div>
+      </div>
+      <div class="top-center">
+        <div id="clock">--------- --:--:-- UTC</div>
+        <div id="sim-state">&nbsp;</div>
+        <div id="sim-controls" role="group" aria-label="Simulation speed">
+          <button type="button" data-speed="0" title="Pause / resume (Space)">❚❚</button>
+          <button type="button" data-speed="1" class="active">1×</button>
+          <button type="button" data-speed="10">10×</button>
+          <button type="button" data-speed="100">100×</button>
+          <button type="button" data-speed="1000">1000×</button>
+          <button type="button" id="sync-btn" title="Sync simulation clock to real UTC">SYNC</button>
+        </div>
+      </div>
+      <div class="top-right">
+        <div id="data-status"><span class="dot"></span><span id="data-status-text">TLE LINK ··· CONNECTING</span></div>
+        <div id="obj-count">TRACKED ··· 0</div>
+        <button type="button" id="refresh-btn" class="btn" title="Re-fetch TLE data from CelesTrak">↻ REFRESH TLE</button>
+      </div>
+    </header>
+
+    <aside id="left-panel" class="panel">
+      <div class="panel-head"><h2>CATALOG</h2><span class="panel-tag">NORAD TLE</span></div>
+      <div class="search-wrap">
+        <input id="search" type="text" placeholder="SEARCH NAME / NORAD ID" autocomplete="off" spellcheck="false" />
+        <div id="search-results" hidden></div>
+      </div>
+      <div id="group-list"></div>
+    </aside>
+
+    <aside id="right-panel" class="panel">
+      <div class="panel-head"><h2>TELEMETRY</h2><span class="panel-tag" id="telemetry-tag">STANDBY</span></div>
+      <div id="telemetry">
+        <div class="telemetry-empty">
+          <p>NO TARGET SELECTED</p>
+          <p class="dim">CLICK AN OBJECT IN THE VIEWPORT<br />OR USE CATALOG SEARCH</p>
+        </div>
+      </div>
+    </aside>
+
+    <footer id="bottombar">
+      <div id="tally"></div>
+      <div class="credits">TLE · CELESTRAK/NORAD&nbsp;&nbsp;·&nbsp;&nbsp;SGP4 · SATELLITE.JS&nbsp;&nbsp;·&nbsp;&nbsp;UNOFFICIAL FAN CONSOLE</div>
+    </footer>
+
+    <div id="loading">
+      <div class="loading-box">
+        <div id="logo-loading" class="logo big"></div>
+        <div class="loading-title">MISTRAL ORBITAL COMMAND</div>
+        <div class="loading-sub">REAL-TIME SPACE OBJECT TRACKING</div>
+        <div class="loading-bar"><div id="loading-bar-fill"></div></div>
+        <div id="loading-log"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

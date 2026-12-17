@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 5" shape-rendering="crispEdges">
+  <rect width="9" height="5" fill="#050507"/>
+  <g>
+    <rect x="0.08" y="0.08" width="0.84" height="0.84" fill="#FFD800"/><rect x="4.08" y="0.08" width="0.84" height="0.84" fill="#FFD800"/><rect x="8.08" y="0.08" width="0.84" height="0.84" fill="#FFD800"/>
+    <rect x="0.08" y="1.08" width="0.84" height="0.84" fill="#FFAF00"/><rect x="1.08" y="1.08" width="0.84" height="0.84" fill="#FFAF00"/><rect x="4.08" y="1.08" width="0.84" height="0.84" fill="#FFAF00"/><rect x="7.08" y="1.08" width="0.84" height="0.84" fill="#FFAF00"/><rect x="8.08" y="1.08" width="0.84" height="0.84" fill="#FFAF00"/>
+    <rect x="0.08" y="2.08" width="0.84" height="0.84" fill="#FF8205"/><rect x="2.08" y="2.08" width="0.84" height="0.84" fill="#FF8205"/><rect x="4.08" y="2.08" width="0.84" height="0.84" fill="#FF8205"/><rect x="6.08" y="2.08" width="0.84" height="0.84" fill="#FF8205"/><rect x="8.08" y="2.08" width="0.84" height="0.84" fill="#FF8205"/>
+    <rect x="0.08" y="3.08" width="0.84" height="0.84" fill="#FF7000"/><rect x="4.08" y="3.08" width="0.84" height="0.84" fill="#FF7000"/><rect x="8.08" y="3.08" width="0.84" height="0.84" fill="#FF7000"/>
+    <rect x="0.08" y="4.08" width="0.84" height="0.84" fill="#FA500F"/><rect x="4.08" y="4.08" width="0.84" height="0.84" fill="#FA500F"/><rect x="8.08" y="4.08" width="0.84" height="0.84" fill="#FA500F"/>
+  </g>
+</svg>

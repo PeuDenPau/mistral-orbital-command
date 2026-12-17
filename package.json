@@ -1,0 +1,21 @@
+{
+  "name": "mistral-orbital-command",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time 3D tracker of satellites and space debris from live TLE data, styled as a Mistral mission-control console.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "generate-fallback": "node scripts/generate-fallback.mjs"
+  },
+  "dependencies": {
+    "satellite.js": "^6.0.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
